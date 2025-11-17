@@ -91,7 +91,3 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 * [Tailwind CSS](https://tailwindcss.com/)
 
 ---
-
-## ME
-
-Built with ❤️ by [@rajanarahul93](https://github.com/rajanarahul93)
